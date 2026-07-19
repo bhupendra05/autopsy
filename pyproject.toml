@@ -29,7 +29,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=7.0", "pytest-cov"]
+dev = ["pytest>=9.1.1", "pytest-cov"]
 
 [project.scripts]
 autopsy = "autopsy.cli:main"
